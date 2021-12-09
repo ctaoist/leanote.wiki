@@ -215,6 +215,7 @@ leanote还定义了一些公用的静态文件url:
     "ReadNum":     32, // 阅读量
     "LikeNum":     33, // 赞的量
     "IsMarkdown":  false, // bool类型, 是否是markdown文章, 如果是, 那么Conent就是markdown内容, 不是html内容
+    "IsTop": false, // bool类型，是否置顶
 }
 ```
 
