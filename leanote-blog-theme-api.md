@@ -28,14 +28,15 @@ leanote 博客模板的语法是`golang`模板语法, `golang`模板语法简洁
 - [tags.html 标签列表页](#tagshtml-标签列表页)
 - [tag_posts.html 标签文章页](#tag_postshtml-标签文章页)
 - [404.html 错误页](#404html-错误页)
-- [golang 模板语法帮助](#golang模板语法帮助)
-_ [关于 $ 和 .](#关于--和-)
-_ [模板引用](#模板引用)
-_ [模板函数](#模板函数)
-_ [if else 条件判断](#if-else-条件判断)
-_ [range 循环](#range-循环)
-_ [revel 的自定义函数](#revel的自定义函数) \* [leanote 的自定义函数](#leanote的自定义函数)
-<!--te-->
+- [golang 模板语法帮助](#golang-模板语法帮助)
+  - [关于 $ 和 .](#关于--和-)
+  - [模板引用](#模板引用)
+  - [模板函数](#模板函数)
+  - [if else 条件判断](#if-else-条件判断)
+  - [range 循环](#range-循环)
+  - [revel 的自定义函数](#revel的自定义函数)
+  - [leanote 的自定义函数](#leanote的自定义函数)
+  <!--te-->
 
 ## 模板组织结构
 
