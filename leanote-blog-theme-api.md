@@ -6,38 +6,6 @@ leanote 博客模板的语法是`golang`模板语法, `golang`模板语法简洁
 
 更具体的大家可以参考[我的主题](https://github.com/ctaoist/leanote-theme-chirpy)。所以 leanote 主题的 API 有所变化，**重新归纳整理**如下：
 
-<!--ts-->
-
-- [模板组织结构](#模板组织结构)
-- [公用变量](#公用变量)
-  - [url 地址](#url-地址)
-  - [页面判断](#页面判断)
-  - [$.recentPosts 最近发表的 5 篇文章](#recentposts-最近发表的5篇文章)
-- [数据结构](#数据结构)
-  - [BlogInfo 博客信息](#bloginfo-博客信息)
-  - [ThemeInfo 主题信息](#themeinfo-主题信息)
-  - [Archive 归档, 按年分类的所有文章](#archive-归档-按年分类的所有文章)
-  - [MonthArchive 按月归档, 用于在类型 Archive 内使用](#montharchive-按月归档-用于在类型archive内使用)
-- [theme.json 主题配置](#themejson-主题配置)
-- [index.html 首页](#indexhtml-首页)
-- [cates.html 分类页](#cateshtml-分类页)
-- [post.html 文章详情页](#posthtml-文章详情页)
-- [search.html 搜索页](#searchhtml-搜索页)
-- [archive.html 归档页](#archivehtml-归档页)
-- [single.html 单页面](#singlehtml-单页面)
-- [tags.html 标签列表页](#tagshtml-标签列表页)
-- [tag_posts.html 标签文章页](#tag_postshtml-标签文章页)
-- [404.html 错误页](#404html-错误页)
-- [golang 模板语法帮助](#golang-模板语法帮助)
-  - [关于 $ 和 .](#关于--和-)
-  - [模板引用](#模板引用)
-  - [模板函数](#模板函数)
-  - [if else 条件判断](#if-else-条件判断)
-  - [range 循环](#range-循环)
-  - [revel 的自定义函数](#revel的自定义函数)
-  - [leanote 的自定义函数](#leanote的自定义函数)
-  <!--te-->
-
 ## 模板组织结构
 
 标准的 leanote 主题模板组织结构如下, 其中`header.html`, `footer.html`, `paging.html`, `share_comment.html`, `highlight.html` 这些仅供其它模板引用, 可以不需要.
