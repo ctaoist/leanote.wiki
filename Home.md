@@ -1,1 +1,10 @@
-Welcome to the leanote wiki!
+**修改了 leanote 的分类页面的逻辑**，使之贴近 Hexo，Jekyll，Hugo 等静态博客，具体描述如下：
+
+1. 原先 Leanote 的逻辑：要整个笔记本被设置成 Blog，才把整个笔记本看成一个分类，子笔记本也是同样的逻辑，而且也没有所有分类的页面
+2. 修改后的逻辑：添加了一个**所有分类页面**，类似[这种](https://blog.ctaoist.cn/blog/cates/ctaoist)；不需要把整个笔记本设置成 Blog，只需要该笔记本下有笔记被设置成 Blog，在所有分类页面中就能看到这个分类
+3. 每篇博客也能看到自己的分类
+
+增加的功能：
+
+1. Mermaid, Chartjs, Emoji 等支持
+2. 博文置顶功能
