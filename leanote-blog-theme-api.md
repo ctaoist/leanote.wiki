@@ -1,10 +1,8 @@
-leanote 博客模板的语法是`golang`模板语法, `golang`模板语法简洁, 很快就会上手，更具体可参考[golang 模板语法帮助](#golang模板语法帮助)；我**修改了 leanote 的分类页面的逻辑**，使之贴近 Hexo，Jekyll，Hugo 等静态博客，具体描述如下：
+leanote 博客模板的语法是`golang`模板语法, `golang`模板语法简洁, 很快就会上手，更具体可参考[golang 模板语法帮助](#golang模板语法帮助)；我**修改了 leanote 的分类页面的逻辑**，具体见 [wiki](https://github.com/ctaoist/leanote/wiki)。
 
-1. 原先 Leanote 的逻辑：要整个笔记本被设置成 Blog，才把整个笔记本看成一个分类，子笔记本也是同样的逻辑，而且也没有所有分类的页面
-2. 修改后的逻辑：添加了一个**所有分类页面**，类似[这种](https://blog.ctaoist.cn/blog/cates/ctaoist)；不需要把整个笔记本设置成 Blog，只需要该笔记本下有笔记被设置成 Blog，在所有分类页面中就能看到这个分类
-3. 每篇博客也能看到自己的分类
+所以 leanote 主题的 API 有所变化，**重新归纳整理**如下：
 
-更具体的大家可以参考[我的主题](https://github.com/ctaoist/leanote-theme-chirpy)。所以 leanote 主题的 API 有所变化，**重新归纳整理**如下：
+>更具体的大家可以参考[我的主题](https://github.com/ctaoist/leanote-theme-chirpy)
 
 ## 模板组织结构
 
