@@ -33,11 +33,11 @@ leanote 博客模板的语法是`golang`模板语法, `golang`模板语法简洁
 
 - 一些[公用的 url](#url-地址)
 - [页面判断](#页面判断)变量
-- `$.singles` 数据结构见[单页面列表](#single.html-单页面)
+- `$.singles` 数据结构见[单页面列表](#singlehtml-单页面)
 - `$.themeInfo` 主题信息，详见 [ThemeInfo 主题信息](#ThemeInfo-主题信息)
 - `$.blogInfo` [博客信息](BlogInfo-博客信息)
-- `$.tags` 标签，详见 [tags.html 标签列表页](#tags.html-标签列表页)
-- `$.recentPosts` [最近发表的 5 篇文章](#$.recentPosts-最近发表的5篇文章)
+- `$.tags` 标签，详见 [tags.html 标签列表页](#tagshtml-标签列表页)
+- `$.recentPosts` [最近发表的 5 篇文章](#$recentPosts-最近发表的5篇文章)
 
 ### url 地址
 
