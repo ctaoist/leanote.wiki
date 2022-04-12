@@ -8,6 +8,7 @@
 
 1. Mermaid, Chartjs, Emoji 等支持
 2. 博文置顶功能
+3. 添加 RSS 功能
 
 修复的功能：
 

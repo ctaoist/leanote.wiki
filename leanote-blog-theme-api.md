@@ -44,7 +44,7 @@ leanote 博客模板的语法是`golang`模板语法, `golang`模板语法简洁
 因为 leanote 支持二级域名和自定义域名, 所以 url 会根据用户的定义而不同, 这里假设用户设置了`http://demo.leanote.com`二级域名, 和` http://demo.com` 自定义域名, 而 leanote 默认的博客域名为`http://blog.leanote.com`
 
 | 变量                         |                                                                                    描述                                                                                    |
-| ---------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------: |
+| ----------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------: |
 | $.siteUrl                    |                                                      当前站点地址, 比如 `http://leanote.com`, `http://localhost:9000`                                                      |
 | $.indexUrl                   | 我的博客首页地址, 比如 `http://blog.leanote.com/用户名`, `http://demo.leanote.com`, `http://demo.com`, 优先级从低到高, 即如果你有自定义域名, 那么就是你的自定义域名 (下同) |
 | $.postUrl                    |                           文章详情页 url, 如 `http://blog.leanote.com/post/用户名`, 或 `http://demo.leanote.com/post` 或 `http://demo.com/post`                            |
@@ -53,6 +53,7 @@ leanote 博客模板的语法是`golang`模板语法, `golang`模板语法简洁
 | $.archivesUrl ($.archiveUrl) |                        归档页 url, 如 `http://blog.leanote.com/archives/用户名` 或 `http://demo.leanote.com/archives` 或 `http://demo.com/archives`                        |
 | $.catesUrl                   |                                                           分类页 url, 如 `http://blog.leanote.com/cates/用户名`                                                            |
 | $.cateUrl                    |                           分类文章页 url, 如 `http://blog.leanote.com/cate/用户名`, 或 `http://demo.leanote.com/cate` 或 `http://demo.com/cate`                            |
+| $.rssUrl | rss url, 如 `http://blog.leanote.com/rss/用户名` |
 | $.tagsUrl                    |                            标签列表页 url, 如 `http://blog.leanote.com/tags/用户名` 或 `http://demo.leanote.com/tags` 或 `http://demo.com/tags`                            |
 | $.tagPostsUrl                |                             标签文章页 url, 如 `http://blog.leanote.com/tag/用户名` 或 `http://demo.leanote.com/tag` 或 `http://demo.com/tag`                              |
 | $.themeBaseUrl               |                                                  主题路径, 用于加载图片, css, js, 如 `/public/upload/123232/themes/32323`                                                  |
