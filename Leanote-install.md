@@ -4,7 +4,7 @@
 
 ## 从 2.6 升级
 
-由于略微调整了数据库，升级先需要先运行 [leanote_2.6.1_to_2.7.0.py](https://gist.github.com/ctaoist/981d660fa5e9c853428f794c6603a98f) 更新数据库。
+由于略微调整了数据库，升级先需要先运行 [leanote_2.6.1_to_2.7.0.py](https://gist.githubusercontent.com/ctaoist/1eb184c539ed6d02d5dc765f3b5481f2/raw/a4ccc0fd6349a7e5f7c04ec351b158a8677f398a/leanote_2.6.1_to_2.7.0.py) 更新数据库。
 
 >建议升级前先**备份数据库**，以防万一
 
