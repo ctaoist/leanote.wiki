@@ -9,7 +9,7 @@
 1. Mermaid, Chartjs, Emoji 等支持
 2. 博文置顶功能
 3. 添加 RSS 功能
-4. 支持七牛云图床，不同的前缀看成不同的相册：`prefix/image-name.png`。
+4. 支持七牛云图床，不同的前缀看成不同的相册：`prefix/image-name.png`，[使用方法](https://github.com/ctaoist/leanote/wiki/Configuration#%E5%9B%BE%E5%BA%8A%E9%85%8D%E7%BD%AE)。
 
 修复的功能：
 
